@@ -1,5 +1,3 @@
-# CI
-
 We use [Circle CI][circle project] to automate test runs (and eventually builds) on PRs.
 
 ## Challenges
