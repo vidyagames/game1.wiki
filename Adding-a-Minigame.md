@@ -12,8 +12,8 @@ Minigames should be created using their own scene, because each minigame scene i
 ## Interfacing with the game from your scene
 
 1. Create a new script to run your minigame that inherits from the "Minigame Runner" script.
-2. On the condition that your minigame is won, call "Passed()" from your script.
-3. On the condition that your minigame is lost, call "Failed()" from your script.
+2. On the condition that your minigame is won, call "Won()" from your script.
+3. On the condition that your minigame is lost, call "Lost()" from your script.
 4. If your minigame behaviors differently based on difficulty, key off of the LevelManager.MinigameDifficulty variable.
 
 ## Loading your minigame from the over-world
